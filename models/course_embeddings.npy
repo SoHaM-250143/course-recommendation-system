@@ -1,0 +1,13 @@
+import numpy as np
+from sklearn.feature_extraction.text import TfidfVectorizer
+import pandas as pd
+from preprocessing import load_datasets
+
+courses, _, _ = load_datasets()
+
+vectorizer = TfidfVectorizer(max_features=5000, stop_words="english")
+X = vectorizer.fit_transform(courses["title"] + " " + courses["clean_description"] + " " + courses["clean_tags"])
+
+# Save embeddings
+np.save("../models/course_embeddings.npy", X.toarray())
+print("✅ course_embeddings.npy saved")

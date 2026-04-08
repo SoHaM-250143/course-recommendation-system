@@ -1,0 +1,13 @@
+# Save TF-IDF vectorizer
+from sklearn.feature_extraction.text import TfidfVectorizer
+import joblib
+import pandas as pd
+from preprocessing import load_datasets
+
+courses, _, _ = load_datasets()
+
+vectorizer = TfidfVectorizer(max_features=5000, stop_words="english")
+vectorizer.fit(courses["title"] + " " + courses["clean_description"] + " " + courses["clean_tags"])
+
+joblib.dump(vectorizer, "../models/tfidf_vectorizer.pkl")
+print("✅ tfidf_vectorizer.pkl saved")

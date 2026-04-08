@@ -1,0 +1,14 @@
+user_id,course_id,action,rating
+101,1,enrolled,5
+101,2,enrolled,4
+101,5,completed,5
+102,1,completed,5
+102,3,enrolled,4
+102,7,completed,5
+103,9,enrolled,4
+103,1,completed,5
+104,3,completed,5
+104,4,enrolled,4
+104,7,completed,5
+105,5,completed,4
+105,10,enrolled,5

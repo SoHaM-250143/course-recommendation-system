@@ -1,0 +1,6 @@
+user_id,name,skills,goals,preferences
+101,Alice,"python,sql","become data analyst","Beginner, Data Analysis"
+102,Bob,"python,ml","work in AI research","Intermediate, Machine Learning"
+103,Charlie,"statistics,excel","learn programming","Beginner, Python"
+104,Diana,"nlp,ml","improve deep learning skills","Advanced, Deep Learning"
+105,Edward,"sql,cloud","transition to cloud engineering","Beginner, Cloud"

@@ -1,0 +1,11 @@
+course_id,title,description,tags,level,rating
+1,Intro to Python,"Learn Python basics: variables, loops, functions.","python,programming",Beginner,4.6
+2,Data Visualization with Python,"Use Matplotlib and Seaborn to create charts and plots.","python,data viz,matplotlib",Beginner,4.4
+3,Machine Learning Basics,"Supervised and unsupervised ML algorithms.","ml,ai,python",Intermediate,4.5
+4,Deep Learning with TensorFlow,"Build neural networks using TensorFlow and Keras.","deep learning,tensorflow,ai",Advanced,4.7
+5,SQL for Data Analysis,"Query databases with SQL for analytics.","sql,database,data analysis",Beginner,4.3
+6,Data Science Project,"End-to-end data science workflow with Python.","data science,python,ml",Intermediate,4.6
+7,Natural Language Processing,"Text analytics and sentiment analysis using NLP.","nlp,text,ai",Intermediate,4.5
+8,Big Data with Hadoop,"Learn Hadoop ecosystem and MapReduce.","big data,hadoop",Advanced,4.2
+9,Statistics for Data Science,"Probability, hypothesis testing, regression.","statistics,math,data science",Beginner,4.5
+10,Cloud Computing Basics,"AWS and cloud infrastructure fundamentals.","cloud,aws,computing",Beginner,4.4

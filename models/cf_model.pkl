@@ -1,0 +1,23 @@
+import joblib
+import scipy.sparse as sp
+from implicit.als import AlternatingLeastSquares
+from preprocessing import load_datasets
+
+courses, users, interactions = load_datasets()
+
+# Encode users & courses
+interactions["user_idx"] = interactions["user_id"].astype("category").cat.codes
+interactions["course_idx"] = interactions["course_id"].astype("category").cat.codes
+
+# Build user-item matrix
+user_item_matrix = sp.coo_matrix(
+    (interactions["rating"], (interactions["user_idx"], interactions["course_idx"]))
+)
+
+# Train ALS
+model = AlternatingLeastSquares(factors=20, regularization=0.1, iterations=20)
+model.fit(user_item_matrix.T)
+
+# Save model
+joblib.dump(model, "../models/cf_model.pkl")
+print("✅ cf_model.pkl saved")

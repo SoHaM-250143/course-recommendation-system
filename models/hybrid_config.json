@@ -1,0 +1,13 @@
+import json
+
+config = {
+    "alpha": 0.35,   # IR weight
+    "beta": 0.25,    # Content-based weight
+    "gamma": 0.35,   # Collaborative weight
+    "delta": 0.05    # Popularity weight
+}
+
+with open("../models/hybrid_config.json", "w") as f:
+    json.dump(config, f, indent=4)
+
+print("✅ hybrid_config.json saved")
