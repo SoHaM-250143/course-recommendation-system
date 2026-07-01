@@ -1,7 +1,7 @@
 import subprocess
 import sys
 import argparse
-
+#run APi function
 def run_api():
     """Run the FastAPI backend"""
     print("🚀 Starting FastAPI server on http://127.0.0.1:8000 ...")
